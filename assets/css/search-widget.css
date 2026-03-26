@@ -1,0 +1,141 @@
+/* ============================================================
+   WPJLC Search Widget — strong specificity to override Elementor
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&display=swap");
+
+.wpjlc-search-widget,
+.wpjlc-search-widget * {
+  box-sizing: border-box;
+}
+
+.wpjlc-search-widget {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Override Elementor form wrappers */
+.wpjlc-search-widget .wpjlc-search-form,
+.elementor .wpjlc-search-widget .wpjlc-search-form,
+.elementor-section .wpjlc-search-widget .wpjlc-search-form {
+  display: flex !important;
+  align-items: center !important;
+  background: #ffffff !important;
+  border-radius: 60px !important;
+  box-shadow: 0 4px 24px rgba(26, 37, 64, 0.13) !important;
+  padding: 6px 6px 6px 24px !important;
+  gap: 0 !important;
+  border: none !important;
+  margin: 0 !important;
+  transition: box-shadow 0.2s;
+}
+
+.wpjlc-search-widget .wpjlc-search-form:focus-within {
+  box-shadow: 0 6px 32px rgba(26, 37, 64, 0.2) !important;
+}
+
+/* Input — kill ALL Elementor input styles */
+.wpjlc-search-widget .wpjlc-search-input,
+.elementor .wpjlc-search-widget .wpjlc-search-input,
+.elementor-section .wpjlc-search-widget input.wpjlc-search-input,
+.wpjlc-search-widget input[type="text"].wpjlc-search-input {
+  flex: 1 !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  font-family: "Open Sans", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  color: #1a2540 !important;
+  min-width: 0 !important;
+  padding: 10px 0 !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  line-height: 1.5 !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+.wpjlc-search-widget input[type="text"].wpjlc-search-input::placeholder {
+  color: #a0a8bb !important;
+  font-weight: 400 !important;
+  opacity: 1 !important;
+}
+
+.wpjlc-search-widget input[type="text"].wpjlc-search-input:focus {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Button — kill ALL Elementor button styles */
+.wpjlc-search-widget .wpjlc-search-btn,
+.elementor .wpjlc-search-widget .wpjlc-search-btn,
+.elementor-section .wpjlc-search-widget button.wpjlc-search-btn,
+.wpjlc-search-widget button[type="submit"].wpjlc-search-btn {
+  flex-shrink: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  background: #E8A020 !important;
+  background-color: #E8A020 !important;
+  color: #1a2540 !important;
+  font-family: "Open Sans", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  padding: 14px 32px !important;
+  border-radius: 50px !important;
+  white-space: nowrap !important;
+  line-height: 1 !important;
+  margin: 0 !important;
+  text-decoration: none !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  transition: background 0.2s, transform 0.15s !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+.wpjlc-search-widget button[type="submit"].wpjlc-search-btn:hover {
+  background: #d4911a !important;
+  background-color: #d4911a !important;
+  color: #1a2540 !important;
+  transform: scale(1.02) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.wpjlc-search-widget button[type="submit"].wpjlc-search-btn:active {
+  transform: scale(0.98) !important;
+}
+
+.wpjlc-search-widget button[type="submit"].wpjlc-search-btn:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Responsive */
+@media (max-width: 540px) {
+  .wpjlc-search-widget .wpjlc-search-form {
+    flex-direction: column !important;
+    border-radius: 20px !important;
+    padding: 12px 16px !important;
+    gap: 10px !important;
+    align-items: stretch !important;
+  }
+
+  .wpjlc-search-widget button[type="submit"].wpjlc-search-btn {
+    width: 100% !important;
+    padding: 14px !important;
+  }
+}
